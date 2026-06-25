@@ -1,20 +1,20 @@
 class Solution:
     def getSecondLargest(self, arr):
-        if len(arr) < 2:
-            return -1
-            
-        largest = float('-inf')
-        second_largest = float('-inf')
+    
+        largest = float("-inf")
+        second_largest = float("-inf")
         
-        for num in arr:
-            if num > largest:
-                second_largest = largest  
-                largest = num
-                
-            elif num != largest and num > second_largest:
-                second_largest = num 
-                
-        if second_largest == float('-inf'):
-            return -1
+        for i in arr:
+            if i > largest:
+                second_largest = largest
+                largest = i
             
-        return second_largest
+            elif i < largest and i > second_largest:
+                second_largest = i
+                
+            
+        if second_largest == float("-inf"):
+                return -1
+            
+        return second_largest   
+
